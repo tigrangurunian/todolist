@@ -14,3 +14,5 @@ yarn-error.log*
 /data/*.sqlite
 /data/*.sqlite-journal
 /data/*.db
+/data/*.sqlite-wal
+/data/*.sqlite-shm
